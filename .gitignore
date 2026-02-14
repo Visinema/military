@@ -1,0 +1,13 @@
+node_modules/
+.pnpm-store/
+.next/
+out/
+coverage/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+*.log
+.DS_Store
+.vercel
+.railway
